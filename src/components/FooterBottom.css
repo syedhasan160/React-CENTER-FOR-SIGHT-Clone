@@ -1,0 +1,4 @@
+#footernav li:hover{
+    color:hsl(45, 100%, 50%);
+    cursor: pointer;
+}

@@ -1,0 +1,9 @@
+#navbar li:hover{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:white;
+    height: 61px;
+    width: full;
+    background: #7765a7;
+}

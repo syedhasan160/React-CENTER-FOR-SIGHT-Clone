@@ -1,0 +1,14 @@
+li{
+    list-style-type:none;
+}
+
+#logotext1:hover{
+    cursor: pointer;
+    color: #3b237b;
+    background: #e5d4d44f;
+}
+#logotext2:hover{
+    cursor: pointer;
+    color: #3b237b;
+    background: #e5d4d44f;
+}

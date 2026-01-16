@@ -1,0 +1,12 @@
+#navdetail li:hover{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:white;
+    height: 100%;
+    width: full;
+}
+#navdetail li:hover{
+    background-color:#7765a7;
+    transition: all 0.1s ease-in-out;
+}
